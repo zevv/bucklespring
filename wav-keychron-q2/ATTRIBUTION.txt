@@ -1,0 +1,8 @@
+Mechanical keyboard typing — MaroonSounds
+https://freesound.org/people/MaroonSounds/sounds/713452/
+CC BY-NC 4.0: https://creativecommons.org/licenses/by-nc/4.0/
+
+Adapted from the public HQ MP3 preview: mono downmix, high-pass filter,
+transient selection, cropping, gain adjustment, fades and key mapping.
+The recording is unlabeled. Down/up pairing and key assignments are
+approximations; samples are reused across keys, including mouse codes.
